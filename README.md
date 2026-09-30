@@ -1,4 +1,3 @@
 # bonevet
 
-froni osht gej
 
