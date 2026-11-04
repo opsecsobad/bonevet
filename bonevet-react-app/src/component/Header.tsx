@@ -1,4 +1,6 @@
-export function Header({title, subtitle}) {
+type HeaderProps = { title: string; subtitle: string }
+
+export function Header({ title, subtitle }: HeaderProps) {
     return(
 
         <header className="bg-blue-600 text-white p-6 shadow-md rounded-b-2xl mb-6">

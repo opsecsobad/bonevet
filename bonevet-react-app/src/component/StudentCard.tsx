@@ -1,4 +1,6 @@
-export function StudentCard({name = "12", course = 2, city = 3, avatarBg = "bg-blue-500"}){
+type StudentCardProps = { name?: string; course?: string; city?: string; avatarBg?: string }
+
+export function StudentCard({ name = "Student", course = "React", city = "Prishtina", avatarBg = "bg-blue-500" }: StudentCardProps){
 
     return(
         <div className="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition duration-300 flex items-center gap-4">
