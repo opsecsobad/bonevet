@@ -4,12 +4,12 @@ import { Counter } from './component/Counter'
 import { Footer } from './component/Footer'
 import { Todo } from './component/Todo'
 
-function default function App() {
+function App() {
   return (
 
     <div className='min-h-screen bg-gray-50 flex flex-col justify-between font-sans'>
 
-      <Header title='Sesioni 10 & 11: React Component, properties and state', 
+      <Header title='Sesioni 10 & 11: React Component, properties and state'
       subtitle="Mesimi praktik i ndertimit te webfaqes"></Header>
 
       <main className='text-xl font-bold text-gray-800 mb-4'>
