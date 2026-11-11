@@ -21,6 +21,23 @@ function Sessioni12(){
         }
     };
         getUsers();
-        }
+        }, []
+    )
+
+    return(
+        <div>
+            <h2>Sessioni 12: te dhena nga API (useEffect)</h2>
+
+            {loading && <p>Po ngarkohen te dhenat...</p>}
+            {error && <p>Gabim: {error}</p>}
+
+            {!loading && !error && (
+                <div>
+                    {users.slice(0, 6).map((users) => (
+                        <UserCard key={users.id} user={user}></UserCard>
+                    ))}
+                </div>
+            )}
+        </div>
     )
 }

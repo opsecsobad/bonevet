@@ -1,8 +1,8 @@
 import { Header } from './component/Header.tsx'
-import { StudentCard } from './component/StudentCard'
-import { Counter } from './component/Counter'
-import { Footer } from './component/Footer'
-import { Todo } from './component/Todo'
+import { StudentCard } from './component/StudentCard.tsx'
+import { Counter } from './component/Counter.tsx'
+import { Footer } from './component/Footer.tsx'
+import { Todo } from './component/Todo.tsx'
 
 function App() {
   return (
@@ -28,6 +28,10 @@ function App() {
           </section>
         </section>
       </main>
+
+      <Counter></Counter>
+      <Todo></Todo>
+      <Footer></Footer>
     </div>
   )
 }
