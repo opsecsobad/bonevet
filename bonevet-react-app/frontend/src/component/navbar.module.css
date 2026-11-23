@@ -1,0 +1,43 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-intems: center;
+    padding: 16px 32px;
+    border: 1px solid white;
+    
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+
+}
+
+.link {
+    text-decoration: none;
+    font-weight: 600;
+    color: inherit;
+    padding: 6px 12px;
+    border-radius: blue;
+    
+}
+
+.activeLink {
+    background-color: green;
+    color: white;
+
+}
+
+.themeBtn {
+    padding: 8px 16;
+    border: none;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+ 
+}
+
+
+

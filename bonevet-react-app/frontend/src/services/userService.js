@@ -6,5 +6,6 @@ export const fetchUsers = async () => {
     if (!response.ok) {
         throw new Error("Deshtoj ngarkimi i the dhenave nga API")
     }
+    
     return await response.json();
 }
