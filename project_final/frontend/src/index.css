@@ -1,0 +1,79 @@
+:root {
+  --wall: #2b3a38;
+  --wall-deep: #223029;
+  --wall-line: #3d4f4c;
+  --chalk: #dde4e0;
+  --chalk-dim: #9aaba6;
+  --paper: #eceee9;
+  --paper-line: #c9cec7;
+  --ink: #1d2422;
+  --ink-dim: #55605c;
+  --manila: #cdb57a;
+  --manila-dark: #b59c5f;
+  --stamp: #b3261e;
+
+  --font: 'Libre Franklin', system-ui, sans-serif;
+
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--chalk);
+  background: var(--wall);
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px 72px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+h1 {
+  font-size: 34px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--manila);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding: 0 16px 56px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
